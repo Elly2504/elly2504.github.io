@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlumbCalc Pro - Professional Plumbing Calculator</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1d1d1f;
+            --secondary: #6e6e73;
+            --accent: #0071e3;
+            --border: #d2d2d7;
+            --card-bg: #f5f5f7;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #1d1d1f;
+                --text: #f5f5f7;
+                --secondary: #a1a1a6;
+                --accent: #2997ff;
+                --border: #424245;
+                --card-bg: #2d2d2f;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 48px 24px;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 0 40px;
+        }
+        .hero-icon {
+            font-size: 64px;
+            margin-bottom: 16px;
+        }
+        h1 {
+            font-size: 40px;
+            font-weight: 700;
+            letter-spacing: -1px;
+            margin-bottom: 8px;
+        }
+        .tagline {
+            font-size: 20px;
+            color: var(--secondary);
+            margin-bottom: 32px;
+        }
+        .links-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 40px 0;
+        }
+        .link-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px 24px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--text);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .link-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-decoration: none;
+        }
+        .link-card .icon {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+        .link-card h3 {
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .link-card p {
+            font-size: 13px;
+            color: var(--secondary);
+            margin: 0;
+        }
+        .features {
+            margin: 40px 0;
+        }
+        .features h2 {
+            font-size: 28px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 24px;
+            letter-spacing: -0.5px;
+        }
+        .feature-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        .feature-item {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 20px;
+            font-size: 15px;
+        }
+        .feature-item .fi-icon {
+            margin-right: 8px;
+        }
+        .nav {
+            border-bottom: 1px solid var(--border);
+            padding: 16px 24px;
+            text-align: center;
+        }
+        .nav a {
+            margin: 0 16px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .nav a:hover { text-decoration: underline; }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--secondary);
+            font-size: 13px;
+        }
+        .footer a { color: var(--secondary); }
+        @media (max-width: 600px) {
+            .links-grid, .feature-list {
+                grid-template-columns: 1fr;
+            }
+            h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+        <a href="eula.html">EULA</a>
+        <a href="support.html">Support</a>
+    </nav>
+
+    <div class="container">
+        <div class="hero">
+            <div class="hero-icon">&#128295;</div>
+            <h1>PlumbCalc Pro</h1>
+            <p class="tagline">Professional Plumbing Calculator Suite</p>
+        </div>
+
+        <div class="links-grid">
+            <a href="privacy-policy.html" class="link-card">
+                <div class="icon">&#128274;</div>
+                <h3>Privacy Policy</h3>
+                <p>How we handle your data</p>
+            </a>
+            <a href="terms-of-use.html" class="link-card">
+                <div class="icon">&#128220;</div>
+                <h3>Terms of Use</h3>
+                <p>Usage terms &amp; subscriptions</p>
+            </a>
+            <a href="eula.html" class="link-card">
+                <div class="icon">&#128221;</div>
+                <h3>EULA</h3>
+                <p>License agreement</p>
+            </a>
+            <a href="support.html" class="link-card">
+                <div class="icon">&#128172;</div>
+                <h3>Support</h3>
+                <p>FAQ &amp; contact</p>
+            </a>
+        </div>
+
+        <div class="features">
+            <h2>12 Professional Calculators</h2>
+            <div class="feature-list">
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Water Supply Sizing</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Drainage Pipe Sizing</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Water Heater Sizing</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Gas Pipe Sizing</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Friction Loss</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Drainage Slope</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Backflow Prevention</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Grease Trap Sizing</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Stormwater Drainage</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Cost Estimator</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Code Comparison</div>
+                <div class="feature-item"><span class="fi-icon">&#128204;</span> Fixture Reference</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 PlumbCalc Pro. All rights reserved.</p>
+            <p style="margin-top: 8px;">
+                <a href="mailto:karapapak656@gmail.com">karapapak656@gmail.com</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

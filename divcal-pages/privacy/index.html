@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DivCal — Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #1d1d1f;
+            background: #ffffff;
+            padding: 24px 16px;
+        }
+        .container { max-width: 700px; margin: 0 auto; }
+        h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+        h2 { font-size: 20px; font-weight: 600; margin-top: 32px; margin-bottom: 12px; color: #1d1d1f; }
+        p, li { font-size: 15px; color: #424245; margin-bottom: 12px; }
+        ul { padding-left: 20px; margin-bottom: 16px; }
+        li { margin-bottom: 8px; }
+        .subtitle { font-size: 15px; color: #86868b; margin-bottom: 24px; }
+        .divider { height: 1px; background: #d2d2d7; margin: 32px 0; }
+        a { color: #0071e3; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .badge { display: inline-block; background: #f5f5f7; border-radius: 6px; padding: 2px 8px; font-size: 13px; color: #86868b; margin-bottom: 24px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">DivCal — Dividend Tracker & Calendar</p>
+        <span class="badge">Effective: March 19, 2026</span>
+
+        <p>DivCal ("the App") is developed by an independent developer. This Privacy Policy explains how the App collects, uses, and protects your information.</p>
+
+        <h2>1. Information We Collect</h2>
+
+        <p><strong>Data stored locally on your device:</strong></p>
+        <ul>
+            <li>Portfolio holdings (ticker symbols, share counts, cost basis)</li>
+            <li>Dividend event data and history (fetched from financial APIs)</li>
+            <li>Stock information and price data</li>
+            <li>App preferences and notification settings (via UserDefaults)</li>
+        </ul>
+
+        <p><strong>Data stored in your device's Keychain (encrypted):</strong></p>
+        <ul>
+            <li>Apple Sign-In credentials (user identifier, name, email) — only if you choose to sign in</li>
+        </ul>
+
+        <p><strong>Data collected anonymously:</strong></p>
+        <ul>
+            <li>Anonymous usage analytics via TelemetryDeck (e.g., which features are used, app launches). TelemetryDeck does not collect personally identifiable information, device identifiers, or IP addresses.</li>
+        </ul>
+
+        <h2>2. How We Collect Data</h2>
+        <ul>
+            <li><strong>On-device processing:</strong> All portfolio data, holdings, and dividend calculations are processed and stored entirely on your device using Apple's SwiftData framework. Your financial data never leaves your device.</li>
+            <li><strong>Network requests:</strong> The App sends stock ticker symbols to our backend API (hosted on Supabase) to fetch publicly available dividend data and stock prices. Only ticker symbols are sent — no personal information, device identifiers, or account data is transmitted.</li>
+            <li><strong>Analytics:</strong> Anonymous, aggregated usage events are sent to TelemetryDeck. No user-identifiable data is included.</li>
+        </ul>
+
+        <h2>3. How We Use Your Data</h2>
+        <ul>
+            <li>To display dividend information, payment calendars, and portfolio analytics</li>
+            <li>To send local notifications about upcoming ex-dates and payment dates (with your permission)</li>
+            <li>To process in-app purchases and manage your subscription status</li>
+            <li>To improve the App based on anonymous usage patterns</li>
+        </ul>
+
+        <h2>4. Third-Party Services</h2>
+        <p>The App uses the following third-party services:</p>
+        <ul>
+            <li><strong>Supabase</strong> (backend API): Receives only stock ticker symbols to return dividend and price data. No personal data is sent. <a href="https://supabase.com/privacy">Supabase Privacy Policy</a></li>
+            <li><strong>Apple StoreKit</strong> (subscription management): In-app purchases and subscriptions are managed entirely through Apple's native StoreKit framework. All transaction data is handled directly by Apple. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
+            <li><strong>TelemetryDeck</strong> (analytics): Receives anonymous, non-identifiable usage events. No IP addresses, device IDs, or personal data are collected. <a href="https://telemetrydeck.com/privacy">TelemetryDeck Privacy Policy</a></li>
+            <li><strong>Apple Sign-In</strong>: If you choose to sign in, Apple provides your name and email (which you can choose to hide). This data is stored only in your device's Keychain.</li>
+        </ul>
+
+        <h2>5. Data Retention & Deletion</h2>
+        <ul>
+            <li>All portfolio and dividend data is stored locally on your device and can be deleted at any time via Settings → Data → Clear All Data.</li>
+            <li>Uninstalling the App removes all locally stored data.</li>
+            <li>Apple Sign-In credentials can be removed by signing out in the App's Settings.</li>
+            <li>Anonymous analytics data cannot be linked back to you and is retained by TelemetryDeck per their data retention policy.</li>
+            <li>Subscription transaction data is managed by Apple and retained per Apple's policies.</li>
+        </ul>
+
+        <h2>6. Your Rights</h2>
+        <ul>
+            <li>You can delete all app data at any time from within the App.</li>
+            <li>You can deny or revoke notification permissions via iOS Settings.</li>
+            <li>You can sign out of Apple Sign-In at any time.</li>
+            <li>You can request information about your data by contacting us at the email below.</li>
+            <li>EU/EEA users have additional rights under GDPR including the right to access, rectification, erasure, and data portability.</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>The App is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us so we can delete it.</p>
+
+        <h2>8. Data Security</h2>
+        <p>We take reasonable measures to protect your information. All network communications use HTTPS encryption. Sensitive credentials are stored in the iOS Keychain, which provides hardware-level encryption. Your portfolio data remains on your device and is not transmitted to any server.</p>
+
+        <h2>9. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+        <h2>10. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy or your data, please contact us at:</p>
+        <p><a href="mailto:support@divcal.app">support@divcal.app</a></p>
+
+        <div class="divider"></div>
+        <p style="font-size: 13px; color: #86868b;">&copy; 2026 DivCal. All rights reserved.</p>
+    </div>
+</body>
+</html>
